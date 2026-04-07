@@ -1,0 +1,7 @@
+{
+  "status": "not-run",
+  "validated_at": null,
+  "blocking_gap_ids": [],
+  "conditional_gap_ids": [],
+  "notes": "No validation has been run yet. Use /validate to run delivery-validator."
+}

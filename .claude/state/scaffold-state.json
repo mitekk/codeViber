@@ -1,0 +1,11 @@
+{
+  "mode": "not-started",
+  "stage": "not-started",
+  "requirement_summary": "",
+  "current_plan": [],
+  "active_subagents": [],
+  "artifact_refs": [],
+  "open_gap_ids": [],
+  "validator_status": "not-run",
+  "next_action": "run /scaffold <requirement> to begin"
+}
